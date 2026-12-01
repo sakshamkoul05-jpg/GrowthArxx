@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Growarxx — Marketing &amp; Tech Solutions</title>
+<meta name="description" content="Growarxx is a marketing & tech studio building websites, apps, AI solutions and ad campaigns that fill rooms, tables and calendars. 45+ clients served all over the globe.">
+<link rel="icon" type="image/png" href="assets/growarxx-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/growarxx-mark.png" alt="" class="loader-mark">
+  <div class="loader-count" id="loaderCount">0</div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top" aria-label="Growarxx home">
+    <img src="assets/growarxx-logo.png" alt="Growarxx" class="brand-logo">
+  </a>
+  <nav class="main-nav" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#clients">Clients</a>
+    <a href="#services">Services</a>
+    <a href="#results">Results</a>
+    <a href="#process">Process</a>
+  </nav>
+  <a class="header-cta" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<div class="overlay-menu" id="overlayMenu" aria-hidden="true">
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#clients">Clients</a>
+    <a href="#services">Services</a>
+    <a href="#results">Results</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="overlay-foot">
+    <a href="mailto:growtharxxx@gmail.com">growtharxxx@gmail.com</a>
+    <a href="https://www.instagram.com/growarxx" target="_blank" rel="noopener">@growarxx</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-meta reveal">
+      <span class="mono">Marketing &amp; Tech Solutions</span>
+      <span class="mono hero-meta-right">Websites · Apps · Ads · AI</span>
+    </div>
+    <h1 class="hero-title" aria-label="We build brands that grow">
+      <span class="line"><span>WE BUILD</span></span>
+      <span class="line"><span>BRANDS THAT</span></span>
+      <span class="line"><span class="accent-word">GROW<em>.</em></span></span>
+    </h1>
+    <div class="hero-sub reveal">
+      <p>Growarxx is a marketing &amp; tech studio for ambitious local businesses — childcare, hospitality, clinics, studios, salons and e-commerce. We design the website, build the system, and run the ads that fill rooms, tables and calendars.</p>
+      <a class="btn-dark" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="stat"><span class="stat-num" data-count="45" data-suffix="+">0</span><span class="stat-label">Clients served, all over the globe</span></div>
+      <div class="stat"><span class="stat-num" data-count="192" data-suffix="K">0</span><span class="stat-label">People reached in one childcare campaign</span></div>
+      <div class="stat"><span class="stat-num" data-count="14.25" data-suffix="%" data-decimals="2">0</span><span class="stat-label">Click rate on that campaign</span></div>
+      <div class="stat"><span class="stat-num" data-count="25" data-suffix="+">0</span><span class="stat-label">Brands &amp; businesses on the roster</span></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Stepping Stones ELC</span><i>✦</i><span>Embrace Wellness Studio</span><i>✦</i><span>Toothclub</span><i>✦</i><span>Studio Pilates International</span><i>✦</i><span>Crèche Baby Trees</span><i>✦</i><span>Last Tangle Salon</span><i>✦</i><span>The Richmond Dental Clinic</span><i>✦</i><span>Silving Studios</span><i>✦</i><span>Leichhardt Car Mechanics</span><i>✦</i><span>Kora House</span><i>✦</i><span>Pahad Organics</span><i>✦</i><span>LAWFIC</span><i>✦</i>
+      <span>Stepping Stones ELC</span><i>✦</i><span>Embrace Wellness Studio</span><i>✦</i><span>Toothclub</span><i>✦</i><span>Studio Pilates International</span><i>✦</i><span>Crèche Baby Trees</span><i>✦</i><span>Last Tangle Salon</span><i>✦</i><span>The Richmond Dental Clinic</span><i>✦</i><span>Silving Studios</span><i>✦</i><span>Leichhardt Car Mechanics</span><i>✦</i><span>Kora House</span><i>✦</i><span>Pahad Organics</span><i>✦</i><span>LAWFIC</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- CLIENTS -->
+  <section class="section" id="clients">
+    <div class="section-head reveal">
+      <span class="mono">( 01 — Clients )</span>
+      <h2>Trusted across<br>time zones</h2>
+      <p class="section-lede">From Sydney childcare centres to a Strasbourg crèche, a Toronto dental clinic to a Washington salon — one studio, one standard: work that books, fills and sells.</p>
+    </div>
+    <ul class="index-list">
+      <li class="reveal"><span class="idx">01</span><span class="idx-name">Stepping Stones Early Learning Centre</span><span class="idx-meta">Childcare · Meta &amp; Google Ads</span><span class="idx-place">Sydney, Australia</span></li>
+      <li class="reveal"><span class="idx">02</span><span class="idx-name">Embrace Wellness Studio</span><span class="idx-meta">Wellness · Meta Ads</span><span class="idx-place">Manchester, UK</span></li>
+      <li class="reveal"><span class="idx">03</span><span class="idx-name">Studio Pilates International</span><span class="idx-meta">Fitness · Meta Ads</span><span class="idx-place">Sydney, Australia</span></li>
+      <li class="reveal"><span class="idx">04</span><span class="idx-name">Toothclub</span><span class="idx-meta">Dental · Digital</span><span class="idx-place">United Kingdom</span></li>
+      <li class="reveal"><span class="idx">05</span><span class="idx-name">Crèche Baby Trees</span><span class="idx-meta">Childcare · Digital</span><span class="idx-place">Strasbourg, France</span></li>
+      <li class="reveal"><span class="idx">06</span><span class="idx-name">Last Tangle Salon</span><span class="idx-meta">Salon · Digital</span><span class="idx-place">Washington, USA</span></li>
+      <li class="reveal"><span class="idx">07</span><span class="idx-name">Leichhardt Car Mechanics</span><span class="idx-meta">Automotive · Digital</span><span class="idx-place">Sydney, Australia</span></li>
+      <li class="reveal"><span class="idx">08</span><span class="idx-name">The Richmond Dental Clinic</span><span class="idx-meta">Dental · Digital</span><span class="idx-place">Toronto, Canada</span></li>
+      <li class="reveal"><span class="idx">09</span><span class="idx-name">Silving Studios</span><span class="idx-meta">Creative Studio · Digital</span><span class="idx-place">Toronto, Canada</span></li>
+    </ul>
+    <div class="roster reveal">
+      <span class="mono roster-label">Also on the roster</span>
+      <p class="roster-names">Kora House · Pahad Organics · LAWFIC · MVHOMES · CUBTIX · Guleri · Garuda SS · Prout Journal · The Vedara · Pahad Trust · Dashmesh Traders · Kashmir Cultural Trust · Doodhvale Farms · Krishna Ayurveda · Cafe Desire · Solihull SAP</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="section-head reveal">
+      <span class="mono">( 02 — Services )</span>
+      <h2>Everything a brand<br>needs to grow</h2>
+    </div>
+    <ul class="index-list services-list">
+      <li class="reveal"><span class="idx">01</span><span class="idx-name">Websites</span><span class="idx-meta">Fast, booking-led sites that turn visits into enquiries</span><span class="idx-place">Design + Build</span></li>
+      <li class="reveal"><span class="idx">02</span><span class="idx-name">Mobile Apps</span><span class="idx-meta">Products people actually keep on their home screen</span><span class="idx-place">iOS + Android</span></li>
+      <li class="reveal"><span class="idx">03</span><span class="idx-name">UI / UX Design</span><span class="idx-meta">Interfaces that feel premium and read instantly</span><span class="idx-place">Research + Design</span></li>
+      <li class="reveal"><span class="idx">04</span><span class="idx-name">E-Commerce</span><span class="idx-meta">Stores with checkout flows built to convert</span><span class="idx-place">Store + Payments</span></li>
+      <li class="reveal"><span class="idx">05</span><span class="idx-name">Meta &amp; Google Ads</span><span class="idx-meta">Full-funnel campaigns, creative included, reported weekly</span><span class="idx-place">Paid Growth</span></li>
+      <li class="reveal"><span class="idx">06</span><span class="idx-name">SEO &amp; Generative SEO</span><span class="idx-meta">Found on Google — and in AI answers</span><span class="idx-place">Organic Growth</span></li>
+      <li class="reveal"><span class="idx">07</span><span class="idx-name">AI Solutions</span><span class="idx-meta">AI agents, voice assistants and smart content systems</span><span class="idx-place">AI + Automation</span></li>
+      <li class="reveal"><span class="idx">08</span><span class="idx-name">Business Automation</span><span class="idx-meta">CRM dashboards and workflows that remove manual work</span><span class="idx-place">Systems</span></li>
+    </ul>
+  </section>
+
+  <!-- SELECTED WORK -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <span class="mono">( 03 — Selected Work )</span>
+      <h2>Live work,<br>real businesses</h2>
+      <p class="section-lede">A selection of projects you can open right now. Every one shipped, live, and working for its owner.</p>
+    </div>
+    <div class="work-grid">
+      <a class="work-card reveal" href="https://steppingstoneselc.com.au" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Ads · Childcare</span>
+        <h3>Stepping Stones ELC</h3>
+        <p>Meta + Google Ads for a Sydney childcare group — one centre sold out, the next filling fast.</p>
+        <span class="work-link">steppingstoneselc.com.au ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://toothclub.co.uk" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Digital · Dental</span>
+        <h3>Toothclub</h3>
+        <p>Digital presence for a UK dental brand built around clear pricing and easy booking.</p>
+        <span class="work-link">toothclub.co.uk ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://korahouse.in" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Website · Hospitality</span>
+        <h3>Kora House</h3>
+        <p>A boutique stay with a booking-led website and photography that sells the rooms.</p>
+        <span class="work-link">korahouse.in ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://pahadorganics.vercel.app" target="_blank" rel="noopener">
+        <span class="work-card-top mono">E-Commerce · Food</span>
+        <h3>Pahad Organics</h3>
+        <p>A 43-product organic store with online ordering and a full seller admin CRM behind it.</p>
+        <span class="work-link">Visit the store ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://lawfic.pro" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Product · Legal Tech</span>
+        <h3>LAWFIC</h3>
+        <p>A premium fintech-grade wallet experience designed for a legal-tech product.</p>
+        <span class="work-link">lawfic.pro ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://mvhomes.vercel.app" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Website · Real Estate</span>
+        <h3>MVHOMES</h3>
+        <p>Brand identity and a property-listing website for a growing real-estate business.</p>
+        <span class="work-link">Visit the site ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://guleri.com" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Website</span>
+        <h3>Guleri</h3>
+        <p>A clean, confident web presence, designed and shipped end to end.</p>
+        <span class="work-link">guleri.com ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://garuda-ss.com" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Website</span>
+        <h3>Garuda SS</h3>
+        <p>Corporate website with a sharp, trustworthy front door for new clients.</p>
+        <span class="work-link">garuda-ss.com ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://proutjournal.com" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Website · Publishing</span>
+        <h3>Prout Journal</h3>
+        <p>A publishing platform built for long-form reading and easy editorial updates.</p>
+        <span class="work-link">proutjournal.com ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://pahadtrust.org" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Website · Non-Profit</span>
+        <h3>Pahad Trust</h3>
+        <p>A trust's digital home — clear, credible and simple to maintain.</p>
+        <span class="work-link">pahadtrust.org ↗</span>
+      </a>
+      <a class="work-card reveal" href="https://kashmirculturaltrust.in" target="_blank" rel="noopener">
+        <span class="work-card-top mono">Website · Culture</span>
+        <h3>Kashmir Cultural Trust</h3>
+        <p>An archive and showcase for cultural work, books and heritage.</p>
+        <span class="work-link">kashmirculturaltrust.in ↗</span>
+      </a>
+      <div class="work-card work-card-cta reveal">
+        <span class="work-card-top mono">Your business here</span>
+        <h3>Next case study:<br>yours.</h3>
+        <p>Tell us what "full" looks like for you — seats, tables, bookings, orders — and we'll build the system that gets there.</p>
+        <a class="work-link" href="#contact">Start the conversation ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results" id="results">
+    <div class="section-head reveal">
+      <span class="mono light">( 04 — Results )</span>
+      <h2 class="light">Ads that fill<br>real rooms</h2>
+    </div>
+    <div class="results-grid">
+      <div class="result-big reveal">
+        <span class="result-num">192K</span>
+        <span class="result-label">people reached for Stepping Stones ELC, Sydney</span>
+      </div>
+      <div class="result-big reveal">
+        <span class="result-num">14.25%</span>
+        <span class="result-label">click rate across the same campaigns</span>
+      </div>
+      <div class="result-note reveal">
+        <p>One centre <strong>sold out</strong>. The focus centre went from empty seats to a steady enquiry flow — Meta and Google Ads, creative, landing pages and tracking, all run by Growarxx, reported in plain numbers every week.</p>
+        <p class="result-note-small">That's the standard we bring to every account: no hefty agency retainer, no setup fee theatre — senior work, transparent reporting, and a team that treats your budget like its own.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process">
+    <div class="section-head reveal">
+      <span class="mono">( 05 — Process )</span>
+      <h2>Simple on the surface.<br>Serious underneath.</h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step reveal"><span class="mono">01</span><h3>Discover</h3><p>We audit your market, competitors and current presence — and put the gaps in plain numbers.</p></div>
+      <div class="process-step reveal"><span class="mono">02</span><h3>Build</h3><p>Website, creative, tracking and campaigns — designed, written and built in-house, approved by you before anything goes live.</p></div>
+      <div class="process-step reveal"><span class="mono">03</span><h3>Launch</h3><p>Campaigns go live fast, with every click and enquiry tracked from day one.</p></div>
+      <div class="process-step reveal"><span class="mono">04</span><h3>Scale</h3><p>Weekly optimisation and honest reporting. What works gets more budget; what doesn't gets cut.</p></div>
+    </div>
+    <div class="about-strip reveal">
+      <img src="assets/growarxx-mark.png" alt="Growarxx cube mark" class="about-mark">
+      <p><strong>Growarxx Marketing &amp; Tech Solutions</strong> is a founder-led studio. You talk to the people doing the work — no account-manager telephone game, no hefty traditional-agency overhead. Just a small, senior team that has shipped websites, apps and ad campaigns for 45+ clients all over the globe.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <span class="mono light reveal">( 06 — Contact )</span>
+    <h2 class="contact-title reveal">LET'S<br>GROW<em>.</em></h2>
+    <p class="contact-lede reveal">Tell us about your business and what "full" looks like. We reply with honest first thoughts — and if we can't help, we'll say so.</p>
+    <div class="contact-links reveal">
+      <a class="contact-link" href="mailto:growtharxxx@gmail.com">
+        <span class="mono">Email</span>
+        <span class="contact-link-value">growtharxxx@gmail.com</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <a class="contact-link" href="https://www.instagram.com/growarxx" target="_blank" rel="noopener">
+        <span class="mono">Instagram</span>
+        <span class="contact-link-value">@growarxx</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <img src="assets/growarxx-logo.png" alt="Growarxx" class="footer-logo">
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#work">Work</a><a href="#clients">Clients</a><a href="#services">Services</a><a href="#results">Results</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Growarxx Marketing &amp; Tech Solutions</span>
+    <span class="mono">Websites · Apps · Ads · AI</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
