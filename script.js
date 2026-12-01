@@ -105,7 +105,7 @@
     counters.forEach(function(c){ cio.observe(c); });
   } else { counters.forEach(animateCount); }
 
-  // Card spotlight + tilt, magnetic buttons, custom cursor (fine pointers only)
+  // Card spotlight + tilt, magnetic buttons (fine pointers only)
   if(matchMedia("(hover:hover) and (pointer:fine)").matches && !reduced){
     document.querySelectorAll(".card, .work-card").forEach(function(card){
       card.addEventListener("mousemove", function(e){
@@ -130,20 +130,6 @@
       b.addEventListener("mouseleave", function(){ b.style.transform = ""; });
     });
 
-    var dot = document.createElement("div"); dot.className = "cursor-dot";
-    var ring = document.createElement("div"); ring.className = "cursor-ring";
-    document.body.appendChild(dot); document.body.appendChild(ring);
-    var mx = -100, my = -100, gx = -100, gy = -100;
-    addEventListener("mousemove", function(e){ mx = e.clientX; my = e.clientY; dot.style.left = mx+"px"; dot.style.top = my+"px"; });
-    (function loop(){
-      gx += (mx - gx) * .16; gy += (my - gy) * .16;
-      ring.style.left = gx+"px"; ring.style.top = gy+"px";
-      requestAnimationFrame(loop);
-    })();
-    document.querySelectorAll("a, button, .chip, .card, .work-card").forEach(function(el){
-      el.addEventListener("mouseenter", function(){ ring.classList.add("hovering"); });
-      el.addEventListener("mouseleave", function(){ ring.classList.remove("hovering"); });
-    });
   }
 
   // Footer year
