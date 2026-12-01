@@ -32,18 +32,13 @@
     }, 70);
   }
 
-  // Header state + scroll progress + parallax orbs
+  // Header state + parallax orbs
   var header = document.querySelector(".site-header");
-  var prog = document.querySelector(".scroll-progress");
   var orbs = document.querySelectorAll(".orb");
   var ticking = false;
   function onScroll(){
     var y = window.scrollY;
     if(header) header.classList.toggle("scrolled", y > 24);
-    if(prog){
-      var h = document.documentElement.scrollHeight - innerHeight;
-      prog.style.width = (h > 0 ? (y/h)*100 : 0) + "%";
-    }
     if(!reduced){
       orbs.forEach(function(o, i){
         o.style.transform = "translateY(" + (y * (i ? .12 : .22)) + "px)";

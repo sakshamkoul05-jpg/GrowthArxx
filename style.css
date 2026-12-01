@@ -193,7 +193,6 @@ a.work-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(1
 .page-veil.leave{transform:translateY(0)!important}
 body.entered .page-veil{transform:translateY(-101%)}
 /* Scroll progress */
-.scroll-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--green),var(--green-bright));width:0;z-index:150}
 /* Custom cursor */
 .cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:400;border-radius:50%;transform:translate(-50%,-50%)}
 .cursor-dot{width:8px;height:8px;background:var(--green)}
