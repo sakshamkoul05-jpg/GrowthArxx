@@ -1,9 +1,5 @@
-# Growarxx — Marketing & Tech Solutions
+# GrowthArxx — Marketing & Tech Solutions
 
-Official website for Growarxx Marketing & Tech Solutions: websites, mobile apps, UI/UX, e-commerce, AI solutions, Meta & Google Ads, SEO and business automation for clients all over the globe.
+Official website for GrowthArxx Marketing & Tech Solutions: Meta & Google Ads, SEO & SEM, websites, mobile apps, UI/UX, e-commerce, AI solutions and business automation for 45+ clients all over the globe.
 
-Static site — `index.html` + `style.css` + `script.js`, no build step. Deployable as-is on Vercel (framework preset: Other / no build command, output = root).
-
-Note: the official Growarxx logo is embedded directly in `index.html` as a data URI (the GitHub connector used to publish this repo cannot transfer binary image files). The original logo PNGs live in `assets/` in the local workspace copy.
-
-Contact: growtharxxx@gmail.com · Instagram [@growarxx](https://www.instagram.com/growarxx)
+Multi-page static site (no build step): `index.html`, `ads.html`, `seo.html`, `web-apps.html`, `automation-ai.html`, shared `style.css` + `script.js`. The official logo is embedded in the HTML as a data URI (the GitHub connector cannot transfer binary files); the original PNGs live in the local `assets/` folder.
